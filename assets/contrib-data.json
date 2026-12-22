@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T07:19:55.224Z",
+  "generatedAt": "2026-12-22T07:35:53.998Z",
   "source": "graphql",
   "total": 131,
   "activeDays": 37,
-  "currentStreak": 11,
+  "currentStreak": 0,
   "longestStreak": 11,
   "bestDay": {
     "date": "2026-10-18",
@@ -11,10 +11,6 @@
   },
   "max": 21,
   "days": [
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
     {
       "date": "2025-12-23",
       "count": 0
@@ -1470,6 +1466,10 @@
     {
       "date": "2026-12-21",
       "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0
     }
   ]
 }
